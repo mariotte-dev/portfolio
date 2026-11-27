@@ -19,3 +19,9 @@ h3{margin:0 0 6px;font-size:18px}
 .muted{color:var(--muted)}
 a{color:var(--accent)}
 footer{padding:40px 20px;color:var(--muted);font-size:14px}
+.timeline{display:grid;gap:12px}
+.item{padding:14px 18px;border-left:3px solid var(--accent);background:var(--card);border-radius:0 10px 10px 0}
+.item .when{display:block;color:var(--accent);font-size:13px}
+.item h3{margin:2px 0}
+.item p{margin:0;color:var(--muted)}
+@media(min-width:760px){.timeline{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr 1fr}}
